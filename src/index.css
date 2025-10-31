@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Enterprise neutral palette */
+    --background: 0 0% 98%;
+    --foreground: 210 11% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 11% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 11% 15%;
+
+    /* Deep blue accent for professional financial UI */
+    --primary: 217 91% 35%;
+    --primary-foreground: 0 0% 98%;
+
+    /* Subtle grays for secondary elements */
+    --secondary: 210 9% 96%;
+    --secondary-foreground: 210 11% 25%;
+
+    --muted: 210 9% 96%;
+    --muted-foreground: 210 8% 50%;
+
+    --accent: 210 9% 96%;
+    --accent-foreground: 210 11% 25%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 210 12% 89%;
+    --input: 210 12% 89%;
+    --ring: 217 91% 35%;
+
+    /* Custom enterprise colors */
+    --enterprise-bg: 210 6% 97%;
+    --enterprise-border: 210 12% 92%;
+    --enterprise-accent: 217 91% 35%;
+    --enterprise-accent-light: 217 91% 45%;
+    
+    /* Sidebar specific colors */
+    --sidebar-bg: 210 9% 98%;
+    --sidebar-border: 210 12% 92%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark theme for enterprise use */
+    --background: 210 11% 8%;
+    --foreground: 210 9% 95%;
+
+    --card: 210 11% 10%;
+    --card-foreground: 210 9% 95%;
+
+    --popover: 210 11% 10%;
+    --popover-foreground: 210 9% 95%;
+
+    --primary: 217 91% 55%;
+    --primary-foreground: 210 11% 8%;
+
+    --secondary: 210 8% 15%;
+    --secondary-foreground: 210 9% 85%;
+
+    --muted: 210 8% 15%;
+    --muted-foreground: 210 8% 65%;
+
+    --accent: 210 8% 15%;
+    --accent-foreground: 210 9% 85%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 210 9% 95%;
+
+    --border: 210 8% 18%;
+    --input: 210 8% 18%;
+    --ring: 217 91% 55%;
+
+    /* Dark enterprise colors */
+    --enterprise-bg: 210 8% 12%;
+    --enterprise-border: 210 8% 18%;
+    --enterprise-accent: 217 91% 55%;
+    --enterprise-accent-light: 217 91% 65%;
+    
+    --sidebar-bg: 210 8% 10%;
+    --sidebar-border: 210 8% 18%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
